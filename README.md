@@ -1,6 +1,4 @@
-<img src="https://i.ibb.co/RkMKTCfn/download.gif" alt="download" border="0">
-
-hello! i am Jay!
+<img src="https://i.ibb.co/RkMKTCfn/download.gif" alt="download" border="1">
 
 [my attabook](https://jaycoolepic.atabook.org/)
 
