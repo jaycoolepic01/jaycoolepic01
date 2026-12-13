@@ -2,7 +2,8 @@
 
 hello! i am Jay!
 
-https://jaycoolepic.atabook.org/
+[atabook](https://jaycoolepic.atabook.org/)
+
 https://jaycoolepic.straw.page
 
 
