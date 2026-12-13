@@ -1,4 +1,4 @@
-<img src="https://i.ibb.co/RkMKTCfn/download.gif" alt="download" border="1">
+<img src="https://i.ibb.co/RkMKTCfn/download.gif" alt="download" border="10">
 
 [my attabook](https://jaycoolepic.atabook.org/)
 
