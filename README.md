@@ -2,9 +2,9 @@
 
 hello! i am Jay!
 
-[atabook](https://jaycoolepic.atabook.org/)
+[my attabook](https://jaycoolepic.atabook.org/)
 
-https://jaycoolepic.straw.page
+[my stuff](https://jaycoolepic.straw.page)
 
 
 <p align="center">
